@@ -1,0 +1,49 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="1w1maEqUamebL2sKKja3">
+    <mxGraphModel dx="1204" dy="1650" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tNye_yo302es83Un4bNL-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="Valoluukku" vertex="1">
+          <mxGeometry height="43" width="86" x="317" y="-131" as="geometry" />
+        </mxCell>
+        <mxCell id="tNye_yo302es83Un4bNL-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Etäisyysanturi" vertex="1">
+          <mxGeometry height="35" width="86" x="199" y="-334" as="geometry" />
+        </mxCell>
+        <mxCell id="tNye_yo302es83Un4bNL-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Lamppu" vertex="1">
+          <mxGeometry height="38" width="76" x="209" y="-126" as="geometry" />
+        </mxCell>
+        <mxCell id="tNye_yo302es83Un4bNL-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="Skannaa ympäristöä 180-asteen alueella" vertex="1">
+          <mxGeometry height="91.75" width="183.5" x="155.25" y="-436" as="geometry" />
+        </mxCell>
+        <mxCell id="tNye_yo302es83Un4bNL-13" parent="1" style="triangle;whiteSpace=wrap;html=1;shapeInside=1;rotation=-90;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="362.03" width="626.15" x="-69.08" y="-164.94" as="geometry" />
+        </mxCell>
+        <mxCell id="tNye_yo302es83Un4bNL-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="127" x="181" y="-137" as="geometry" />
+        </mxCell>
+        <mxCell id="tNye_yo302es83Un4bNL-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="60" width="8" x="285" y="-138" as="geometry" />
+        </mxCell>
+        <mxCell id="tNye_yo302es83Un4bNL-7" parent="1" style="triangle;whiteSpace=wrap;html=1;shapeInside=1;rotation=-90;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="212" width="159" x="164.5" y="-323.5" as="geometry" />
+        </mxCell>
+        <mxCell id="tNye_yo302es83Un4bNL-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="60" width="8" x="257" y="-137" as="geometry" />
+        </mxCell>
+        <mxCell id="tNye_yo302es83Un4bNL-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="60" width="8" x="193" y="-137" as="geometry" />
+        </mxCell>
+        <mxCell id="tNye_yo302es83Un4bNL-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="31" width="31" x="224" y="-122.5" as="geometry" />
+        </mxCell>
+        <mxCell id="tNye_yo302es83Un4bNL-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="60" width="8" x="219" y="-137" as="geometry" />
+        </mxCell>
+        <mxCell id="tNye_yo302es83Un4bNL-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Laserosoitin" vertex="1">
+          <mxGeometry height="35" width="86" x="199" y="-369" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
