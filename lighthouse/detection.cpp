@@ -9,9 +9,10 @@ static NewPing sonar(TRIGGER_PIN, ECHO_PIN, MAX_DISTANCE);
 static int distances[181];
 
 // Fire one ping and store the result
-void readDistanceAt(int angle) {
-  if (angle < 0 || angle > 180) return;
+int readDistanceAt(int angle) {
+  if (angle < 0 || angle > 180) return 0;
   distances[angle] = sonar.ping_cm();
+  return distances[angle];
 }
 
 // Find the closest object and return the angle of its center.

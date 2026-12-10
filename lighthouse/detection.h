@@ -14,7 +14,8 @@
 #define TOLERANCE 15
 
 // Take one distance reading at the given angle index and store it.
-void readDistanceAt(int angle);
+// Returns the distance in cm (0 = no response, or invalid angle).
+int readDistanceAt(int angle);
 
 // Retunr the angle of the closest object
 int detectClosest();
